@@ -1,0 +1,14 @@
+{
+  "name": "@adminchik/my-npm-workshop",
+  "version": "1.0.1",
+  "description": "work",
+  "repository": "https://github.com/gozhiyol/praktychna3",
+  "keywords": [],
+  "license": "ISC",
+  "author": "gozhiy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
